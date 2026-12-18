@@ -1,0 +1,13 @@
+{
+  "name": "stop-fixing-people-code-reel",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "100% Pure-Code 9:16 Editorial 2.5D Vector Psychology Reel (Playwright Canvas + Authority Voice EN/ES + Procedural Foley SFX + FFmpeg)",
+  "scripts": {
+    "render": "node scripts/render_video.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "title": "Never Try to Fix Someone Who Refuses to Change",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "padSeconds": 0.3,
+    "endPadSeconds": 0.95
+  },
+  "languages": {
+    "en": {
+      "voice": "en-US-AndrewNeural",
+      "voiceProfile": "authority",
+      "keyWords": [
+        "never",
+        "fix",
+        "refuses",
+        "change",
+        "exhaust",
+        "personal",
+        "responsibility",
+        "support",
+        "encourage",
+        "direction",
+        "force",
+        "stop",
+        "carrying",
+        "choices",
+        "lose",
+        "save",
+        "themselves"
+      ],
+      "shots": [
+        {
+          "id": "shot_01",
+          "scene": "chains_exhaustion",
+          "title": "Chains & Exhaustion",
+          "rate": "-4%",
+          "pitch": "-3Hz",
+          "narration": "Never try to fix someone who refuses to change, you will only exhaust yourself.",
+          "sfx": "chain_drag",
+          "sfxDelay": 0.12
+        },
+        {
+          "id": "shot_02",
+          "scene": "personal_responsibility",
+          "title": "Personal Responsibility",
+          "rate": "-5%",
+          "pitch": "-4Hz",
+          "narration": "Because real change requires personal responsibility.",
+          "sfx": "tension_strain",
+          "sfxDelay": 0.1
+        },
+        {
+          "id": "shot_03",
+          "scene": "support_encourage",
+          "title": "Support & Encourage",
+          "rate": "-3%",
+          "pitch": "-2Hz",
+          "narration": "You can support someone, encourage them,",
+          "sfx": "warm_swell",
+          "sfxDelay": 0.08
+        },
+        {
+          "id": "shot_04",
+          "scene": "better_direction",
+          "title": "Better Direction",
+          "rate": "-4%",
+          "pitch": "-3Hz",
+          "narration": "and show them a better direction, but you cannot force them to become a person they don't want to be.",
+          "sfx": "low_whoosh",
+          "sfxDelay": 0.15
+        },
+        {
+          "id": "shot_05",
+          "scene": "cracked_mirror",
+          "title": "Cracked Mirror",
+          "rate": "-5%",
+          "pitch": "-4Hz",
+          "narration": "So stop carrying the responsibility for choices that aren't yours,",
+          "sfx": "mirror_crack",
+          "sfxDelay": 0.45
+        },
+        {
+          "id": "shot_06",
+          "scene": "broken_chains_sunrise",
+          "title": "Broken Chains & Sunrise",
+          "rate": "-6%",
+          "pitch": "-4Hz",
+          "narration": "you'll only lose yourself trying to save someone who won't help themselves.",
+          "sfx": "chain_snap",
+          "sfxDelay": 0.35
+        }
+      ]
+    },
+    "es": {
+      "voice": "es-MX-JorgeNeural",
+      "voiceProfile": "authority",
+      "keyWords": [
+        "nunca",
+        "arreglar",
+        "niega",
+        "cambiar",
+        "agotaras",
+        "personal",
+        "responsabilidad",
+        "apoyar",
+        "animar",
+        "direccion",
+        "obligar",
+        "deja",
+        "cargar",
+        "decisiones",
+        "perderas",
+        "salvar",
+        "ayudarse"
+      ],
+      "shots": [
+        {
+          "id": "shot_01",
+          "scene": "chains_exhaustion",
+          "title": "Cadenas y Agotamiento",
+          "rate": "-4%",
+          "pitch": "-3Hz",
+          "narration": "Nunca intentes arreglar a alguien que se niega a cambiar, solo te agotarás.",
+          "sfx": "chain_drag",
+          "sfxDelay": 0.12
+        },
+        {
+          "id": "shot_02",
+          "scene": "personal_responsibility",
+          "title": "Responsabilidad Personal",
+          "rate": "-5%",
+          "pitch": "-4Hz",
+          "narration": "Porque el cambio real requiere responsabilidad personal.",
+          "sfx": "tension_strain",
+          "sfxDelay": 0.1
+        },
+        {
+          "id": "shot_03",
+          "scene": "support_encourage",
+          "title": "Apoyar y Animar",
+          "rate": "-3%",
+          "pitch": "-2Hz",
+          "narration": "Puedes apoyar a alguien, animarlo,",
+          "sfx": "warm_swell",
+          "sfxDelay": 0.08
+        },
+        {
+          "id": "shot_04",
+          "scene": "better_direction",
+          "title": "Mejor Dirección",
+          "rate": "-4%",
+          "pitch": "-3Hz",
+          "narration": "y mostrarle una mejor dirección, pero no puedes obligarlo a ser alguien que no quiere ser.",
+          "sfx": "low_whoosh",
+          "sfxDelay": 0.15
+        },
+        {
+          "id": "shot_05",
+          "scene": "cracked_mirror",
+          "title": "Espejo Roto",
+          "rate": "-5%",
+          "pitch": "-4Hz",
+          "narration": "Así que deja de cargar con la responsabilidad de decisiones que no son tuyas,",
+          "sfx": "mirror_crack",
+          "sfxDelay": 0.45
+        },
+        {
+          "id": "shot_06",
+          "scene": "broken_chains_sunrise",
+          "title": "Cadenas Rotas y Amanecer",
+          "rate": "-6%",
+          "pitch": "-4Hz",
+          "narration": "solo te perderás intentando salvar a alguien que no quiere ayudarse a sí mismo.",
+          "sfx": "chain_snap",
+          "sfxDelay": 0.35
+        }
+      ]
+    }
+  }
+}
